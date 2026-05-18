@@ -1,0 +1,254 @@
+[
+  {
+    "id": "rooftop_sunset",
+    "name": "Rooftop Bar at Sunset",
+    "prompt": "standing on a rooftop bar at golden hour, city skyline behind, warm ambient lighting, candid relaxed pose",
+    "category": "social",
+    "enabled": true
+  },
+  {
+    "id": "wine_bar",
+    "name": "Wine Bar Evening",
+    "prompt": "seated at an elegant wine bar, soft dim lighting, exposed brick walls, holding a glass of wine, warm smile",
+    "category": "social",
+    "enabled": true
+  },
+  {
+    "id": "dinner_party",
+    "name": "Dinner Party",
+    "prompt": "at a dinner party table with friends, candles and place settings visible, laughing naturally, warm indoor lighting",
+    "category": "social",
+    "enabled": true
+  },
+  {
+    "id": "beach_bonfire",
+    "name": "Beach Bonfire",
+    "prompt": "sitting near a beach bonfire at dusk, ocean in background, warm firelight on face, relaxed casual vibe",
+    "category": "social",
+    "enabled": true
+  },
+  {
+    "id": "house_party",
+    "name": "House Party",
+    "prompt": "at a stylish house party, string lights in background, holding a drink, candid mid-conversation moment",
+    "category": "social",
+    "enabled": true
+  },
+  {
+    "id": "pool_party",
+    "name": "Pool Party",
+    "prompt": "at a sunlit pool party, turquoise water in background, bright natural light, fun summer atmosphere",
+    "category": "social",
+    "enabled": true
+  },
+  {
+    "id": "hiking_trail",
+    "name": "Hiking Trail",
+    "prompt": "on a scenic hiking trail, lush green forest or mountain vista behind, natural daylight, active outdoor look",
+    "category": "outdoors",
+    "enabled": true
+  },
+  {
+    "id": "beach_day",
+    "name": "Beach Day",
+    "prompt": "on a sandy beach with ocean waves behind, bright sunny day, natural relaxed pose, coastal breeze feel",
+    "category": "outdoors",
+    "enabled": true
+  },
+  {
+    "id": "park_walk",
+    "name": "Park Walk",
+    "prompt": "walking through a beautiful city park, tree-lined path, dappled sunlight, casual stroll, autumn or spring foliage",
+    "category": "outdoors",
+    "enabled": true
+  },
+  {
+    "id": "ski_slope",
+    "name": "Ski Slope",
+    "prompt": "on a snowy ski slope, mountain peaks in background, bright winter sun, ski gear, fresh powder snow",
+    "category": "outdoors",
+    "enabled": true
+  },
+  {
+    "id": "cycling_path",
+    "name": "Cycling Path",
+    "prompt": "on a scenic cycling path, bicycle nearby, open countryside or riverside, golden hour light, athletic casual",
+    "category": "outdoors",
+    "enabled": true
+  },
+  {
+    "id": "botanical_garden",
+    "name": "Botanical Garden",
+    "prompt": "in a lush botanical garden, tropical plants and flowers surrounding, soft natural light, serene peaceful setting",
+    "category": "outdoors",
+    "enabled": true
+  },
+  {
+    "id": "gym_workout",
+    "name": "Gym Workout",
+    "prompt": "in a modern gym, clean equipment in background, mid-workout candid shot, athletic wear, focused energy",
+    "category": "fitness",
+    "enabled": true
+  },
+  {
+    "id": "yoga_studio",
+    "name": "Yoga Studio",
+    "prompt": "in a bright yoga studio, wooden floors, natural light from large windows, peaceful pose, mindful atmosphere",
+    "category": "fitness",
+    "enabled": true
+  },
+  {
+    "id": "tennis_court",
+    "name": "Tennis Court",
+    "prompt": "on a tennis court, racket in hand, bright outdoor light, athletic stance, clean court lines visible",
+    "category": "fitness",
+    "enabled": true
+  },
+  {
+    "id": "running_path",
+    "name": "Running Path",
+    "prompt": "on a running path through a park, morning light, athletic wear, mid-stride or post-run glow, energetic",
+    "category": "fitness",
+    "enabled": true
+  },
+  {
+    "id": "rock_climbing",
+    "name": "Rock Climbing Wall",
+    "prompt": "at an indoor rock climbing wall, colorful holds visible, harness and chalk, determined expression, active pose",
+    "category": "fitness",
+    "enabled": true
+  },
+  {
+    "id": "swimming_pool",
+    "name": "Swimming Pool",
+    "prompt": "at a clean swimming pool, lane markers visible, bright aquatic lighting, athletic swimwear, fresh active look",
+    "category": "fitness",
+    "enabled": true
+  },
+  {
+    "id": "airport_lounge",
+    "name": "Airport Departure Lounge",
+    "prompt": "in a modern airport departure lounge, large windows showing planes, carry-on luggage nearby, world traveler vibe",
+    "category": "travel",
+    "enabled": true
+  },
+  {
+    "id": "european_cafe",
+    "name": "European Caf\u00e9",
+    "prompt": "at a charming European sidewalk caf\u00e9, cobblestone street, espresso cup on table, old-world architecture behind",
+    "category": "travel",
+    "enabled": true
+  },
+  {
+    "id": "tropical_resort",
+    "name": "Tropical Resort",
+    "prompt": "at a tropical resort, palm trees and turquoise water, luxury poolside or beachfront, golden sun, vacation glow",
+    "category": "travel",
+    "enabled": true
+  },
+  {
+    "id": "city_landmark",
+    "name": "City Landmark",
+    "prompt": "in front of an iconic city landmark, tourist setting, vibrant urban energy, natural daylight, travel snapshot style",
+    "category": "travel",
+    "enabled": true
+  },
+  {
+    "id": "night_market",
+    "name": "Night Market",
+    "prompt": "at a vibrant night market, colorful lanterns and food stalls, warm street lighting, lively atmosphere, casual exploring",
+    "category": "travel",
+    "enabled": true
+  },
+  {
+    "id": "mountain_vista",
+    "name": "Mountain Vista",
+    "prompt": "at a breathtaking mountain vista overlook, dramatic peaks and valleys below, golden hour, windswept adventurous look",
+    "category": "travel",
+    "enabled": true
+  },
+  {
+    "id": "cozy_living_room",
+    "name": "Cozy Living Room",
+    "prompt": "in a cozy living room, soft blankets, warm lamp light, comfortable sofa, relaxed at-home candid moment",
+    "category": "home",
+    "enabled": true
+  },
+  {
+    "id": "home_kitchen",
+    "name": "Home Kitchen Cooking",
+    "prompt": "in a bright home kitchen, cooking ingredients on counter, natural window light, apron or casual wear, genuine smile",
+    "category": "home",
+    "enabled": true
+  },
+  {
+    "id": "reading_nook",
+    "name": "Reading Nook",
+    "prompt": "in a cozy reading nook, book in hand, warm side lamp, cushions and blankets, peaceful quiet afternoon vibe",
+    "category": "home",
+    "enabled": true
+  },
+  {
+    "id": "balcony_terrace",
+    "name": "Balcony Terrace",
+    "prompt": "on a sunlit balcony or terrace, city or garden view, morning coffee, railing and plants, fresh open-air feel",
+    "category": "home",
+    "enabled": true
+  },
+  {
+    "id": "home_office",
+    "name": "Home Office",
+    "prompt": "in a stylish home office, clean desk setup, natural light from window, focused but approachable, modern decor",
+    "category": "home",
+    "enabled": true
+  },
+  {
+    "id": "morning_bedroom",
+    "name": "Morning Bedroom",
+    "prompt": "in a bright bedroom, morning sunlight through curtains, white linens, just-woken relaxed natural look, soft tones",
+    "category": "home",
+    "enabled": true
+  },
+  {
+    "id": "art_gallery",
+    "name": "Art Gallery",
+    "prompt": "in a modern art gallery, white walls with paintings, clean minimal space, contemplative pose, cultured atmosphere",
+    "category": "culture",
+    "enabled": true
+  },
+  {
+    "id": "live_music",
+    "name": "Live Music Venue",
+    "prompt": "at a live music venue, stage lights in background, intimate concert setting, enjoying the music, vibrant energy",
+    "category": "culture",
+    "enabled": true
+  },
+  {
+    "id": "bookshop",
+    "name": "Bookshop",
+    "prompt": "in a charming independent bookshop, tall shelves of books, warm lighting, browsing or holding a book, intellectual cozy vibe",
+    "category": "culture",
+    "enabled": true
+  },
+  {
+    "id": "farmers_market",
+    "name": "Farmers Market",
+    "prompt": "at a colorful farmers market, fresh produce stalls, outdoor morning light, canvas bags, wholesome community feel",
+    "category": "culture",
+    "enabled": true
+  },
+  {
+    "id": "film_festival",
+    "name": "Film Festival",
+    "prompt": "at a film festival event, movie posters and red accents, evening lighting, dressed up smart casual, cinephile vibe",
+    "category": "culture",
+    "enabled": true
+  },
+  {
+    "id": "rooftop_cinema",
+    "name": "Rooftop Cinema",
+    "prompt": "at an outdoor rooftop cinema, projector screen in background, string lights, blankets and cushions, starry night sky",
+    "category": "culture",
+    "enabled": true
+  }
+]
